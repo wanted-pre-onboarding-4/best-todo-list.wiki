@@ -31,3 +31,7 @@ git commit -m “setting: lint fix”
 - feat : 새로운 기능 추가작업 브랜치 
 - fix : 기능 수정중인 브랜치
 - refactor : 코드 구조 수정중인 브랜치
+
+# ISSUE
+
+- 개발 간 이슈 발생 시 Issues 탭에 등록하여 문제를 공유합니다.
