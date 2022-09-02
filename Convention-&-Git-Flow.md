@@ -81,7 +81,7 @@ git branch -d 브랜치이름
     # 1. 현재 브랜치가 feat-admin-page인 경우, 해당 브랜치에서 개발 진행
     
     # 2. 현재 브랜치가 feat-admin-page가 아닌 경우, 일단 feat-admin-page로 전환한 후 개발함
-    git checkout feat-product-api
+    git checkout feat-admin-page
     ```
     
 
