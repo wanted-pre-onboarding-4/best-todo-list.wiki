@@ -16,21 +16,18 @@ git commit -m “feat: Footer Component 구현”
 git commit -m “setting: lint fix”
 ```
 
-# Branch Guide
-### flow
+# Git Flow
 
-항상 작업은 본 레포지토리가 아닌 Fork를 통해 본인 레포지토리로 옮긴 후 진행합니다.
-본인 레포지토리에서 브랜치 생성 후 진행합니다.
+1. 작업은 항상 `develop` 브랜치에서 분기하여 작업합니다.
+2. 브랜치 이름은 [actions]-[기능명] 처럼 하이픈으로 구분합니다. (ex. feat/login-api)
+3. 작업이 끝난 후 `develop` 브랜치를 `pull` 받아 `conflict` 여부를 확인합니다.
+4. `conflict`가 발생했다면 해결하고, 그렇지 않다면 `develop` 브랜치로 `Pull Request` 요청을 합니다.
+5. 모든 `Pull Request`는 팀원들의 리뷰를 거친 뒤 `merge`합니다.
+6. `develop` 브랜치로 모든 작업 사항들이 합쳐지면 `master` 브랜치로 `merge`합니다.
 
-브랜치 이름은 [actions]-[기능명] 처럼 하이픈으로 구분합니다.
 
 ### actions
 
 - feat : 새로운 기능 추가작업 브랜치 
 - fix : 기능 수정중인 브랜치
 - refactor : 코드 구조 수정중인 브랜치
-
-### merge
-
-merge 시에는 반드시 먼저 본 레포지토리의 dev에서 pull을 시행해 충돌을 확인->해결한 후
-본 레포지토리의 dev브랜치에 pull request 넣으시면 됩니다.
