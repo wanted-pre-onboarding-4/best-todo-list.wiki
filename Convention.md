@@ -1,11 +1,20 @@
 # Commit Convention
-- [ADD]: 신규 파일 추가
-- [UPDATE]: 코드 변경이 일어날 때
-- [REFACTOR]: 코드를 리팩토링 했을 때
-- [FIX]: 잘못된 링크 정보 변경, 필요한 모듈 추가 및 삭제
-- [REMOVE]: 파일 제거
-- [STYLE]: 디자인 관련 변경사항
-- [DOCS]: 문서 작업
+
+[AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
+
+- `feat` : 새로운 기능 추가
+- `fix` : 버그 수정
+- `test` : 테스트 코드 작성 및 수정
+- `style` : 컴포넌트 스타일 및 테마 변경 등의 수정 사항
+- `chore` : 화면 및 로직의 변화가 없는 작업(ex: 파일 구조 변경)
+- `setting` : Eslint, dependency, config 파일 등의 수정 사항
+- `docs` : README 파일 수정
+
+```bash
+git commit -m “feat: Footer Component 구현”
+
+git commit -m “setting: lint fix”
+```
 
 # Branch Guide
 ### flow
