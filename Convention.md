@@ -19,7 +19,7 @@ git commit -m “setting: lint fix”
 # Git Flow
 
 1. 작업은 항상 `develop` 브랜치에서 분기하여 작업합니다.
-2. 브랜치 이름은 [actions]-[기능명] 처럼 하이픈으로 구분합니다. (ex. feat/login-api)
+2. 브랜치 이름은 [actions]-[기능명] 처럼 하이픈으로 구분합니다. (ex. feat-login-api)
 3. 작업이 끝난 후 `develop` 브랜치를 `pull` 받아 `conflict` 여부를 확인합니다.
 4. `conflict`가 발생했다면 해결하고, 그렇지 않다면 `develop` 브랜치로 `Pull Request` 요청을 합니다.
 5. 모든 `Pull Request`는 팀원들의 리뷰를 거친 뒤 `merge`합니다.
